@@ -7,4 +7,4 @@ CLS itself has a simple GUI to show the player which parts are connected to whic
 
 CLS is NOT designed to be a stand alone mode.  While it does provide some functionality (specifically an override of the stock crew transfer feature to prevent crew moves where an EVA would realistically be required), it is really designed to be a plugin module to other mods that provide much greater functionality with the information that CLS provides.
 
-As a result, this WIKI targets the modder and not the general KSP player.  THe CLS window is described and Stock Crew transfers explained, but the real content will be focused on the inner workings of CLS and the Interface library provided as a connector the the Core CLS product.
+As a result, this WIKI targets the mod developer and not the general KSP player.  Basic operation of the mod in stand alone mode, the CLS window, and Stock Crew transfers explained, but the bulk of the content provided here will be focused on the inner workings of CLS, providing part module configurations, and use of the Interface library provided as a connector to the core CLS product.
