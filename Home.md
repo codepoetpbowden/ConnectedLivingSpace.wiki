@@ -1,6 +1,6 @@
 [Home ](https://github.com/codepoetpbowden/ConnectedLivingSpace/wiki)|| [Next](https://github.com/codepoetpbowden/ConnectedLivingSpace/wiki/1.0-General-Information)
 
-[Section 1 Ship Manifest Features](https://github.com/codepoetpbowden/ConnectedLivingSpace/wiki/wiki/1.0---Ship-Manifest-Features)  
+[Section 1 General Information](https://github.com/codepoetpbowden/ConnectedLivingSpace/wiki/1.0-General-Information)  
 [Section 2 CLS API](https://github.com/codepoetpbowden/ConnectedLivingSpace/wiki/2.0-CLS-API)  
 [Section 3 Module Manager Configuration](https://github.com/codepoetpbowden/ConnectedLivingSpace/wiki/wiki/3.0-Module-Manager-Configuration)
 ***  
